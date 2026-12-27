@@ -14,4 +14,8 @@ categories = ["date-and-time", "command-line-utilities"]
 name = "holidays"
 path = "src/lib.rs"
 
+[[bin]]
+name = "holidays"
+path = "src/main.rs"
+
 [dependencies]
