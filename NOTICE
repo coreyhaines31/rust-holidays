@@ -1,0 +1,28 @@
+rust-holidays
+Copyright (c) 2026 Corey Haines
+Licensed under the MIT License (see LICENSE).
+
+Holiday data
+------------
+This project bundles no third-party holiday dataset. Every holiday is computed
+at runtime from rules written for this project from public, factual holiday
+definitions. Dates and holiday names are facts, not copied tables. The rules
+are listed in docs/rules.md and were written from these sources:
+
+- United States: 5 U.S.C. 6103 and the U.S. Office of Personnel Management
+  federal holidays page.
+- United Kingdom (England and Wales): the Banking and Financial Dealings Act
+  1971 and the GOV.UK bank holidays page.
+- Canada: the Canada Labour Code (general holidays) and canada.ca.
+- Germany: the nationwide holidays common to every state's holiday law,
+  plus the Unification Treaty for German Unity Day.
+- Australia: the Fair Work Act 2009 and fairwork.gov.au.
+- France: Code du travail, article L3133-1.
+- Japan: the Act on National Holidays (国民の祝日に関する法律) and the Cabinet
+  Office national holidays page. Equinox days use the published formula of the
+  National Astronomical Observatory of Japan.
+- Easter: the anonymous Gregorian computus (Meeus/Jones/Butcher algorithm),
+  a public-domain algorithm.
+
+No ISO standard text is reproduced. Country codes are the ISO 3166-1 alpha-2
+codes, used as identifiers only.
